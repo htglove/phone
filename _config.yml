@@ -16,6 +16,7 @@ author:
 plugins:
   - jekyll-sitemap
   - jekyll-seo-tag
+  - jekyll-feed
 future: false
 exclude: [GUIDE.md, regions.md, README.md]
 naver_verification: "0158ea248dc83c6cd41c8e459e0f256fb0d44b1e"
