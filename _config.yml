@@ -18,5 +18,5 @@ plugins:
   - jekyll-seo-tag
 future: false
 exclude: [GUIDE.md, regions.md, README.md]
-naver_verification: ""
+naver_verification: "0158ea248dc83c6cd41c8e459e0f256fb0d44b1e"
 google_verification: "WnpsJBoBhKpyF5nmFjYctd_F5E67AbCWX-H-GKZhnxA"
